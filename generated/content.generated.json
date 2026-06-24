@@ -1,0 +1,98 @@
+{
+  "appName": "Délai Impôts",
+  "tagline": "Évitez les erreurs et les pénalités grâce à des rappels fiscaux personnalisés.",
+  "heroBadge": "Conforme aux dernières réglementations fiscales.",
+  "heroTitle": "Ne Plus Se Soucier des Dates Limites Fiscales",
+  "heroHighlightedWords": [
+    "dates limites",
+    "fiscales"
+  ],
+  "heroSubtitle": "Délai Impôts vous alerte automatiquement des échéances importantes pour particuliers et professionnels, vous garantissant ainsi une gestion fiscale sereine et en conformité.",
+  "primaryCTA": "Commencer maintenant",
+  "secondaryCTA": "Voir la démo",
+  "stats": [
+    {
+      "value": "2500+",
+      "label": "Particuliers et professionnels protégés"
+    },
+    {
+      "value": "4.9★",
+      "label": "Satisfaction client garantie"
+    },
+    {
+      "value": "98%",
+      "label": "Respect des délais, à chaque fois"
+    }
+  ],
+  "featuresTitle": "Fonctionnalités Clés",
+  "featuresSubtitle": "Une solution simple et efficace pour votre gestion fiscale.",
+  "features": [
+    {
+      "title": "Rappels Personnalisés",
+      "description": "Définissez vos échéances fiscales et recevez des alertes par email et SMS.",
+      "icon": "bell"
+    },
+    {
+      "title": "Gestion Simplifiée",
+      "description": "Suivez l’état de vos impôts en un coup d’œil avec notre tableau de bord intuitif.",
+      "icon": "dashboard"
+    },
+    {
+      "title": "Alertes Proactives",
+      "description": "Ne manquez plus jamais une date limite grâce à nos rappels automatiques et personnalisés.",
+      "icon": "upload"
+    },
+    {
+      "title": "Conformité Garantie",
+      "description": "Restez en conformité avec la législation fiscale française grâce à nos alertes précises.",
+      "icon": "file"
+    }
+  ],
+  "problemTitle": "Le Stress des Dates Limites Fiscales",
+  "problemText": "Les dates limites fiscales peuvent être complexes et stressantes. Oublier une date peut entraîner des pénalités coûteuses et des complications administratives.",
+  "solutionTitle": "Délai Impôts : Votre Allié Fiscal",
+  "solutionText": "Délai Impôts vous simplifie la vie en vous alertant automatiquement des dates limites fiscales, vous permettant de vous concentrer sur votre activité principale.",
+  "pricingTitle": "Tarifs Adaptés à Vos Besoins",
+  "pricingSubtitle": "Choisissez le forfait qui correspond à votre situation et à votre budget.",
+  "pricingPlans": [
+    {
+      "name": "Essentiel",
+      "price": "29€",
+      "period": "/mois",
+      "description": "Alertes par email pour les impôts les plus courants. Idéal pour les particuliers.",
+      "features": [
+        "Rappels par email",
+        "Gestion des dates limites courantes"
+      ],
+      "cta": "Commencer"
+    },
+    {
+      "name": "Expert",
+      "price": "79€",
+      "period": "/mois",
+      "description": "Alertes par email et SMS, gestion complète des dates limites, accès à notre base de données fiscale.",
+      "features": [
+        "Rappels par email et SMS",
+        "Gestion complète des dates limites",
+        "Base de données fiscale"
+      ],
+      "cta": "Choisir Expert",
+      "highlighted": true
+    }
+  ],
+  "faqTitle": "Questions fréquentes",
+  "faq": [
+    {
+      "question": "Délai Impôts est-il conforme à la législation française ?",
+      "answer": "Oui, Délai Impôts est développé en respectant scrupuleusement les dernières réglementations fiscales françaises."
+    },
+    {
+      "question": "Comment fonctionnent les rappels ?",
+      "answer": "Délai Impôts vous envoie des rappels par email et SMS à l'approche des dates limites. Vous pouvez personnaliser les alertes en fonction de vos besoins."
+    }
+  ],
+  "finalCtaTitle": "Prenez le Contrôle de Votre Fiscalité",
+  "finalCtaText": "Ne laissez plus au hasard les dates limites fiscales. Passez à l'action et assurez votre tranquillité d'esprit.",
+  "finalCtaButton": "Commencer maintenant",
+  "footerText": "© Délai Impôts. Tous droits réservés."
+}
